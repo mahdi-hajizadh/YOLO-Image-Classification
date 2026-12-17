@@ -18,3 +18,7 @@ python -m streamlit run yolo_app.py
 ```
 
 Open the local page shown by Streamlit, optionally upload an image, then select **Classify Image**. The first prediction may download `yolo26n-cls.pt` if the weights are unavailable locally.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party packages and model weights remain subject to their respective licenses.
